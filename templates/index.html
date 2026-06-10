@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Heart Rate Prediction Using Retina & Pupil Analysis</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>
+            🫀 Heart Rate Prediction Using Retina & Pupil Analysis
+        </h1>
+
+        <p>
+            Computer Vision • Signal Processing • Machine Learning • Real-Time Analytics
+        </p>
+
+    </div>
+
+    <div class="dashboard">
+
+        <div class="left-panel">
+
+            <div class="card">
+
+                <div class="card-title">
+                    LIVE FACE FEED
+                </div>
+
+                <img
+                    class="video-feed"
+                    src="/video_feed">
+
+            </div>
+
+        </div>
+
+        <div class="right-panel">
+
+            <div class="card eye-card">
+
+                <div class="card-title">
+                    EYE ANALYSIS
+                </div>
+
+                <img
+                    class="eye-feed"
+                    src="/roi_feed">
+
+            </div>
+
+            <div class="metrics">
+
+                <div class="metric-card">
+                    <span>❤️ BPM</span>
+                    <h2 id="hr">0</h2>
+                </div>
+
+                <div class="metric-card">
+                    <span>📡 FREQ</span>
+                    <h2 id="freq">0</h2>
+                </div>
+
+                <div class="metric-card">
+                    <span>🎯 QUALITY</span>
+                    <h2 id="quality">0</h2>
+                </div>
+
+                <div class="metric-card">
+                    <span>🎞 FRAMES</span>
+                    <h2 id="frames">0</h2>
+                </div>
+
+            </div>
+
+            <div class="card graph-card">
+
+                <div class="card-title">
+                    RETINA SIGNAL
+                </div>
+
+                <canvas id="signalChart"></canvas>
+
+            </div>
+
+            <div class="card graph-card">
+
+                <div class="card-title">
+                    FFT SPECTRUM
+                </div>
+
+                <canvas id="fftChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/static/js/dashboard.js"></script>
+
+</body>
+
+</html>
